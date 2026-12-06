@@ -1,5 +1,5 @@
 context:
-  version: "10.3.2"
+  version: "10.4.0"
   major_version: "10"
   component_name: "msgs"
   component_version: "msgs10"
@@ -10,7 +10,7 @@ context:
   protobuf_version: "7.35.1"
   protobuf_major_version: "7"
   next_protobuf_major_version: "8"
-  build_number: 6
+  build_number: 0
 
 recipe:
   name: ${{ name }}
@@ -18,11 +18,10 @@ recipe:
 
 source:
   - url: "https://github.com/gazebosim/${{ repo_name }}/archive/${{ repo_name }}${{ major_version }}_${{ version }}.tar.gz"
-    sha256: "ec4cd00b71f4db67c98d441e1b5431388f100d92bfa47046116b20104da5d679"
+    sha256: "f76b393aaf372fbaf4e0396ee6b7e1efd86602ac24694476862e688d75d5a6a6"
     patches:
       - win_enable_py_tests.patch
       - link_tinyxml2_public.patch
-      - 501.patch
 
 build:
   number: ${{ build_number }}
