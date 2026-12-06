@@ -177,7 +177,4 @@ about:
 
 extra:
   recipe-maintainers:
-    - wolfv
-    - traversaro
-    - j-rivero
-    - Tobias-Fischer
+    - conda-forge/gz-sim
