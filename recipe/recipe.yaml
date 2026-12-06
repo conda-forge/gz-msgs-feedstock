@@ -46,7 +46,7 @@ outputs:
         - ${{ stdlib('c') }}
         - ninja
         - cmake
-        - pkg-config
+        - pkgconf
         - python ${{ python_min }}.*
         # Cross-compiling dependencies
         - if: build_platform != target_platform
@@ -100,7 +100,7 @@ outputs:
         - ${{ stdlib('c') }}
         - ninja
         - cmake
-        - pkg-config
+        - pkgconf
         - python
         # Cross-compiling dependencies
         - if: build_platform != target_platform
@@ -130,7 +130,9 @@ outputs:
       - python:
           imports:
             - gz.msgs10
-          python_version: ${{ python_min }}.*
+          python_version:
+            - ${{ python_min }}.*
+            - "*"
 
   - package:
       name: ${{ name }}
